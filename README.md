@@ -107,3 +107,7 @@ HTTP/HTTPS 隧道需先部署兼容的 PHP 隧道端点。每次请求使用独�
 - 数据库层处理会话、对象操作和同步，供桌面和作业程序调用。 [数据库入口](src/database.rs) · [数据库模块](src/database/)
 - 独立作业程序读取 JSON 并执行任务。 [作业命令行入口](src/bin/harbor-sql-job.rs) · [作业执行代码](src/jobs.rs)
 - 两个平台各有打包脚本，Cargo 使用仓库内的 MySQL 驱动补丁。 [脚本目录](scripts/) · [Cargo 配置](Cargo.toml)
+
+## License / 许可证
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 适用于 zhujiuyi 拥有版权且有权授权的内容；第三方内容仍遵循各自原有许可，已授予的旧版本许可不受影响。
